@@ -1,0 +1,12 @@
+{
+  "name": "marketplace-monolith",
+  "version": "0.1.0",
+  "description": "Small monolithic marketplace demonstrating architectural antipatterns (no insecure code)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["monolith","training","marketplace"],
+  "author": "",
+  "license": "MIT"
+}

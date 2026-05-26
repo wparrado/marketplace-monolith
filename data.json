@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "admin",
+      "passwordHash": "759e3e6282758dd383205c862f6a0ef06159ec8de62f10a8418fe62021d53f4ca5ee55069442734c936c3596bce26fcbeb055f1cca1ba759ad76dbcc27462e9a",
+      "salt": "b1778e4e3f94a182b0d3f589cd558ccc"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Notebook",
+      "price": 19.9,
+      "stock": 4
+    },
+    {
+      "id": 2,
+      "name": "Pen",
+      "price": 1.2,
+      "stock": 50
+    },
+    {
+      "id": 3,
+      "name": "Headphones",
+      "price": 29.99,
+      "stock": 10
+    },
+    {
+      "id": 4,
+      "name": "Keyboard",
+      "price": 49.5,
+      "stock": 7
+    },
+    {
+      "id": 5,
+      "name": "Mouse",
+      "price": 15.0,
+      "stock": 20
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "productId": 1,
+      "createdAt": 1764270000000
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "productId": 3,
+      "createdAt": 1764356400000
+    }
+  ],
+  "sessions": []
+}
